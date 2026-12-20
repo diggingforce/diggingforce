@@ -19,4 +19,4 @@ I'm a passionate developer with experience in programming using JavaScript, Rust
 </div>
 
 ## My website
-[![Huraira](https://huraira.net/buttons/button.png)](https://huraira.net)
+[![Huraira](https://huraira.net/buttons/button.gif)](https://huraira.net)
